@@ -1,4 +1,4 @@
-
+<!-- 
 <section class="testimonial">
     <div class="container">
         <div class="row align-items-center justify-content-between">
@@ -48,4 +48,4 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->

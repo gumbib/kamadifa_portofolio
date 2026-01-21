@@ -1,3 +1,11 @@
+<span>
+    <br></br>
+    <br></br>
+    <br></br>
+    <br></br>
+    <br></br>
+</span>
+
 
 <section class="homeContact">
     <div class="container">
@@ -5,11 +13,11 @@
             <div class="row">
                 <div class="col-lg-6">
                     <div class="section__title">
-                        <span class="sub-title">07 - Say hello</span>
+                        <span class="sub-title">Say hello</span>
                         <h2 class="title">Any questions? Feel free <br> to contact</h2>
                     </div>
                     <div class="homeContact__content">
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
+                        <!-- <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p> -->
                         <h2 class="mail"><a href="mailto:Info@webmail.com">Info@webmail.com</a></h2>
                     </div>
                 </div>

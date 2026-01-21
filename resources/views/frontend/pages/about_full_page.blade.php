@@ -1,6 +1,6 @@
 @extends('frontend.layout.app')
 
-@section('page-title', 'Rasalina - About')
+@section('page-title', 'KAMADIFA UMPWR - About')
 
 @include('frontend.Includes.header')
 
@@ -50,7 +50,7 @@
                 <div class="col-lg-6">
                     <div class="about__content">
                         <div class="section__title">
-                            <span class="sub-title">01 - About me</span>
+                            <span class="sub-title">About me</span>
                             <h2 class="title">{{$data->title}}</h2>
                         </div>
                         <div class="about__exp">
@@ -62,7 +62,7 @@
                             </div>
                         </div>
                         <p class="desc">{{$data->description}}</p>
-                        <a href="about.html" class="btn">Download my resume</a>
+                        <!-- <a href="about.html" class="btn">Download my resume</a> -->
                     </div>
                 </div>
             </div>
@@ -74,7 +74,7 @@
                                 <button class="nav-link active" id="about-tab" data-bs-toggle="tab" data-bs-target="#about" type="button"
                                         role="tab" aria-controls="about" aria-selected="true">About</button>
                             </li>
-                            <li class="nav-item" role="presentation">
+                            <!-- <li class="nav-item" role="presentation">
                                 <button class="nav-link" id="skills-tab" data-bs-toggle="tab" data-bs-target="#skills" type="button"
                                         role="tab" aria-controls="skills" aria-selected="false">Skills</button>
                             </li>
@@ -85,13 +85,13 @@
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link" id="education-tab" data-bs-toggle="tab" data-bs-target="#education" type="button"
                                         role="tab" aria-controls="education" aria-selected="false">education</button>
-                            </li>
+                            </li> -->
                         </ul>
                         <div class="tab-content" id="myTabContent">
                             <div class="tab-pane fade show active" id="about" role="tabpanel" aria-labelledby="about-tab">
                                 {!! $data->long_description !!}
                             </div>
-                            <div class="tab-pane fade" id="skills" role="tabpanel" aria-labelledby="skills-tab">
+                            <!-- <div class="tab-pane fade" id="skills" role="tabpanel" aria-labelledby="skills-tab">
                                 <div class="about__skill__wrap">
                                     <div class="row">
                                         <div class="col-md-6">
@@ -160,8 +160,8 @@
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="tab-pane fade" id="awards" role="tabpanel" aria-labelledby="awards-tab">
+                            </div> -->
+                            <!-- <div class="tab-pane fade" id="awards" role="tabpanel" aria-labelledby="awards-tab">
                                 <div class="about__award__wrap">
                                     <div class="row justify-content-center">
                                         <div class="col-md-6 col-sm-9">
@@ -242,7 +242,7 @@
                                                 <span class="date">2016 - 2020</span>
                                                 <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour,There are many variations of passages of Lorem Ipsum available, but the majority have suffered
                                                     alteration in some form, by injected humour.</p>
-                                            </div>
+                                            </div> -->
                                         </div>
                                     </div>
                                 </div>
@@ -256,7 +256,7 @@
     <!-- about-area-end -->
 
     <!-- services-area -->
-    <section class="services__style__two">
+    <!-- <section class="services__style__two">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-6 col-md-8">
@@ -367,11 +367,11 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
     <!-- services-area-end -->
 
     <!-- testimonial-area -->
-    <section class="testimonial testimonial__style__two">
+    <!-- <section class="testimonial testimonial__style__two">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-xl-9 col-lg-11">
@@ -425,11 +425,11 @@
                 <li><img src="assets/img/icons/testi_shape06.png" alt=""></li>
             </ul>
         </div>
-    </section>
+    </section> -->
     <!-- testimonial-area-end -->
 
     <!-- blog-area -->
-    <section class="blog blog__style__two">
+    <!-- <section class="blog blog__style__two">
         <div class="container">
             <div class="row gx-0 justify-content-center">
                 <div class="col-lg-4 col-md-6 col-sm-9">
@@ -482,39 +482,11 @@
                 <a href="blog.html" class="btn">more blog</a>
             </div>
         </div>
-    </section>
+    </section> -->
     <!-- blog-area-end -->
 
     <!-- contact-area -->
-    <section class="homeContact">
-        <div class="container">
-            <div class="homeContact__wrap">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="section__title">
-                            <span class="sub-title">07 - Say hello</span>
-                            <h2 class="title">Any questions? Feel free <br> to contact</h2>
-                        </div>
-                        <div class="homeContact__content">
-                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
-                            <h2 class="mail"><a href="mailto:Info@webmail.com">Info@webmail.com</a></h2>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="homeContact__form">
-                            <form action="#">
-                                <input type="text" placeholder="Enter name*">
-                                <input type="email" placeholder="Enter mail*">
-                                <input type="number" placeholder="Enter number*">
-                                <textarea name="message" placeholder="Enter Massage*"></textarea>
-                                <button type="submit">Send Message</button>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    @include('frontend.pages.contact')
     <!-- contact-area-end -->
 
 @endsection

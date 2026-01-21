@@ -1,6 +1,6 @@
 @extends('frontend.layout.app')
 
-@section('page-title', 'Rasalina - Portfolio')
+@section('page-title', 'KAMADIFA UMPWR - Portfolio')
 
 
 @include('frontend.Includes.header')

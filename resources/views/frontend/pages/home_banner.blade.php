@@ -20,9 +20,9 @@ $data = homeBannerModel::all()->first();
             </div>
         </div>
     </div>
-    <div class="scroll__down">
+    <!-- <div class="scroll__down">
         <a href="#aboutSection" class="scroll__link">Scroll down</a>
-    </div>
+    </div> -->
     <div class="banner__video">
         <a href="{{$data->video_url}}" class="popup-video"><i class="fas fa-play"></i></a>
 

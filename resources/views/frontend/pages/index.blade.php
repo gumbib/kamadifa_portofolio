@@ -1,6 +1,6 @@
 @extends('frontend.layout.app')
 
-    @section('page-title', 'Rasalina - Personal Portfolio HTML Template')
+    @section('page-title', 'KAMADIFA UMPWR')
 
 
 @include('frontend.Includes.header')
@@ -15,7 +15,7 @@
     <!-- about-area-end -->
 
     <!-- services-area -->
-    @include('frontend.pages.services')
+    <!-- @include('frontend.pages.services') -->
     <!-- services-area-end -->
 
     <!-- work-process-area -->
@@ -31,11 +31,11 @@
     <!-- partner-area-end -->
 
     <!-- testimonial-area -->
-    @include('frontend.pages.testimonials')
+    <!-- @include('frontend.pages.testimonials') -->
     <!-- testimonial-area-end -->
 
     <!-- blog-area -->
-    @include('frontend.pages.blog.blog_home')
+    <!-- @include('frontend.pages.blog.blog_home') -->
     <!-- blog-area-end -->
 
     <!-- contact-area -->

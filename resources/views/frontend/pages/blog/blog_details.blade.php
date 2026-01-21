@@ -64,11 +64,11 @@
                                             <li><a href="portfolio-details.html">Portfolio Details</a></li>
                                         </ul>
                                     </li>
-                                    <li class="active menu-item-has-children"><a href="#">Our Blog</a>
+                                    <!-- <li class="active menu-item-has-children"><a href="#">Our Blog</a>
                                         <ul class="sub-menu">
                                             <li><a href="blog.html">Our News</a></li>
                                             <li class="active"><a href="blog-details.html">News Details</a></li>
-                                        </ul>
+                                        </ul> -->
                                     </li>
                                     <li><a href="contact.html">contact me</a></li>
                                 </ul>

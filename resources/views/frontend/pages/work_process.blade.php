@@ -4,8 +4,8 @@
         <div class="row justify-content-center">
             <div class="col-xl-6 col-lg-8">
                 <div class="section__title text-center">
-                    <span class="sub-title">03 - Working Process</span>
-                    <h2 class="title">A clear product design process is the basis of success</h2>
+                    <span class="sub-title">Alur Kerja</span>
+                    <h2 class="title">Lorem ipsum dolor sit amet</h2>
                 </div>
             </div>
         </div>
@@ -18,8 +18,8 @@
                         <img class="dark" src="{{asset('frontend')}}/assets/img/icons/wp_icon01.png" alt="">
                     </div>
                     <div class="work__process__content">
-                        <h4 class="title">Discover</h4>
-                        <p>Initial ideas or inspiration & Establishment of user needs.</p>
+                        <h4 class="title">Teman Bercerita</h4>
+                        <p>Menjadi ruang aman pertama bagi mahasiswa untuk menyampaikan keluhan atau hambatan kuliah tanpa rasa takut.</p>
                     </div>
                 </div>
             </div>
@@ -31,8 +31,8 @@
                         <img class="dark" src="{{asset('frontend')}}/assets/img/icons/wp_icon02.png" alt="">
                     </div>
                     <div class="work__process__content">
-                        <h4 class="title">Define</h4>
-                        <p>Interpretation & Alignment of findings to project objectives.</p>
+                        <h4 class="title">Identifikasi Masalah</h4>
+                        <p>Memetakan apakah masalah tersebut membutuhkan konseling psikologis atau alat bantu akademik.</p>
                     </div>
                 </div>
             </div>
@@ -44,8 +44,8 @@
                         <img class="dark" src="{{asset('frontend')}}/assets/img/icons/wp_icon03.png" alt="">
                     </div>
                     <div class="work__process__content">
-                        <h4 class="title">Develop</h4>
-                        <p>Design-Led concept and Proposals hearted & assessed</p>
+                        <h4 class="title">Kolaborasi ULDKM</h4>
+                        <p>Menghubungkan mahasiswa dengan konselor/staf ahli dari ULDKM untuk penanganan profesional yang tepat.</p>
                     </div>
                 </div>
             </div>
@@ -57,8 +57,8 @@
                         <img class="dark" src="{{asset('frontend')}}/assets/img/icons/wp_icon04.png" alt="">
                     </div>
                     <div class="work__process__content">
-                        <h4 class="title">Deliver</h4>
-                        <p>Process outcomes finalised & Implemented</p>
+                        <h4 class="title">Solusi & Akses</h4>
+                        <p>Terwujudnya layanan inklusif sehingga mahasiswa dapat menjalani perkuliahan dengan lancar.</p>
                     </div>
                 </div>
             </div>

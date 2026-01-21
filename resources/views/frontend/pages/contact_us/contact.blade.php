@@ -1,6 +1,6 @@
 @extends('frontend.layout.app')
 
-@section('page-title', 'Rasalina - Contact')
+@section('page-title', 'KAMADIFA UMPWR - Contact')
 
 
 @include('frontend.Includes.header')
@@ -40,8 +40,7 @@
 
     <!-- contact-map -->
     <div id="contact-map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96811.54759587669!2d-74.01263924803828!3d40.6880494567041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25bae694479a3%3A0xb9949385da52e69e!2sBarclays%20Center!5e0!3m2!1sen!2sbd!4v1636195194646!5m2!1sen!2sbd"
-                allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.7105873202872!2d110.01146020906003!3d-7.71417089227158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7aebc6c1dd748b%3A0x78119ab8e27a7a19!2sUniversitas%20Muhammadiyah%20Purworejo!5e0!3m2!1sid!2sid!4v1767154020279!5m2!1sid!2sid" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
     <!-- contact-map-end -->
 
@@ -122,11 +121,10 @@
                 <div class="row">
                     <div class="col-lg-6">
                         <div class="section__title">
-                            <span class="sub-title">07 - Say hello</span>
+                            <span class="sub-title">Say hello</span>
                             <h2 class="title">Any questions? Feel free <br> to contact</h2>
                         </div>
                         <div class="homeContact__content">
-                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
                             <h2 class="mail"><a href="mailto:Info@webmail.com">Info@webmail.com</a></h2>
                         </div>
                     </div>

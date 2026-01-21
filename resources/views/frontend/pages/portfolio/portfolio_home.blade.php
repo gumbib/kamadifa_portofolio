@@ -3,8 +3,8 @@
         <div class="row justify-content-center">
             <div class="col-xl-6 col-lg-8">
                 <div class="section__title text-center">
-                    <span class="sub-title">04 - Portfolio</span>
-                    <h2 class="title">All creative work</h2>
+                    <span class="sub-title">Portfolio</span>
+                    <h2 class="title">Kegiatan kami</h2>
                 </div>
             </div>
         </div>
@@ -13,7 +13,7 @@
                 <ul class="nav nav-tabs portfolio__nav" id="portfolioTab" role="tablist">
                     <li class="nav-item" role="presentation">
                         <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button"
-                                role="tab" aria-controls="all" aria-selected="true">All</button>
+                                role="tab" aria-controls="all" aria-selected="true">semua</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="website-tab" data-bs-toggle="tab" data-bs-target="#website" type="button"

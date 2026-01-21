@@ -9,20 +9,17 @@
                         <h4 class="title">+81383 766 284</h4>
                     </div>
                     <div class="footer__widget__text">
-                        <p>There are many variations of passages of lorem ipsum
-                            available but the majority have suffered alteration
-                            in some form is also here.</p>
                     </div>
                 </div>
             </div>
             <div class="col-xl-3 col-lg-4 col-sm-6">
                 <div class="footer__widget">
                     <div class="fw-title">
-                        <h5 class="sub-title">my address</h5>
-                        <h4 class="title">AUSTRALIA</h4>
+                        <h5 class="sub-title">Alamat kami</h5>
+                        <h4 class="title">Purworejo, Indonesia</h4>
                     </div>
                     <div class="footer__widget__address">
-                        <p>Level 13, 2 Elizabeth Steereyt set <br> Melbourne, Victoria 3000</p>
+                        <p>Jl. KH. Ahmad Dahlan <br> Purworejo, Indonesia</p>
                         <a href="mailto:noreply@envato.com" class="mail">noreply@envato.com</a>
                     </div>
                 </div>
@@ -50,7 +47,7 @@
             <div class="row">
                 <div class="col-12">
                     <div class="copyright__text text-center">
-                        <p>Copyright @ Theme_Pure 2021 All right Reserved</p>
+                        <p>Copyright @ KAMADIFA 2025 All right Reserved</p>
                     </div>
                 </div>
             </div>
