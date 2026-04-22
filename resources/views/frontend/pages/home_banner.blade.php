@@ -3,6 +3,7 @@
 $data = homeBannerModel::all()->first();
 @endphp
 
+@if($data)
 <section class="banner">
     <div class="container custom-container">
         <div class="row align-items-center justify-content-center justify-content-lg-between">
@@ -27,3 +28,17 @@ $data = homeBannerModel::all()->first();
         <a href="{{$data->video_url}}" class="popup-video"><i class="fas fa-play"></i></a>
 
 </section>
+@else
+<section class="banner">
+    <div class="container custom-container">
+        <div class="row align-items-center justify-content-center">
+            <div class="col-lg-8 text-center">
+                <div class="banner__content">
+                    <h2 class="title wow fadeInUp" data-wow-delay=".2s">Selamat Datang</h2>
+                    <p class="wow fadeInUp" data-wow-delay=".4s">Konten banner belum diatur. Silakan tambahkan melalui admin dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+@endif

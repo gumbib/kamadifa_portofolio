@@ -27,7 +27,7 @@ class contactRequest extends FormRequest
             'sender_name' => ['required', 'string', 'max:100'],
             'sender_email' => ['required', 'email', 'max:150'],
             'subject' => ['required', 'string', 'max:150'],
-            'address' => ['string'],
+            'address' => ['nullable', 'string'],
             'message' => ['required', 'string']
         ];
     }

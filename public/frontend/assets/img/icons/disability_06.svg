@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Tuna Wicara (Speech Disability) - Clean speech bubble with X -->
+  <rect width="160" height="160" fill="white"/>
+  <!-- Speech bubble -->
+  <path d="M30 35 L130 35 C133 35 135 37 135 40 L135 95 C135 98 133 100 130 100 L70 100 L48 122 L48 100 L30 100 C27 100 25 98 25 95 L25 40 C25 37 27 35 30 35Z" fill="none" stroke="#0054FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- X mark -->
+  <line x1="62" y1="52" x2="98" y2="83" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="98" y1="52" x2="62" y2="83" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+</svg>

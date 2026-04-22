@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Tuna Grahita (Intellectual Disability) - Clean brain -->
+  <rect width="160" height="160" fill="white"/>
+  <!-- Brain left half -->
+  <path d="M80 125 C80 125 60 120 50 108 C40 96 35 85 35 72 C35 58 42 48 52 42 C48 35 50 25 58 20 C66 15 76 18 80 25" fill="none" stroke="#0054FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Brain right half -->
+  <path d="M80 25 C84 18 94 15 102 20 C110 25 112 35 108 42 C118 48 125 58 125 72 C125 85 120 96 110 108 C100 120 80 125 80 125" fill="none" stroke="#0054FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center line -->
+  <path d="M80 30 C80 50 72 60 80 75 C88 90 80 105 80 120" fill="none" stroke="#0054FF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Brain folds left -->
+  <path d="M45 65 C55 62 65 68 72 75" fill="none" stroke="#0054FF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M48 90 C58 85 65 88 72 95" fill="none" stroke="#0054FF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Brain folds right -->
+  <path d="M88 55 C96 52 108 56 115 65" fill="none" stroke="#0054FF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M88 82 C98 78 110 82 118 90" fill="none" stroke="#0054FF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

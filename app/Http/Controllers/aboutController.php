@@ -36,7 +36,7 @@ class aboutController extends Controller
             $data['about_image'] = MyHelpers::uploadImage($request->file('about_image'), 'uploads/images/about');
         }
 
-        // update
+        // update or create
         try {
             $updatedData = [
                 'title' => $data['title'],
@@ -46,11 +46,15 @@ class aboutController extends Controller
             ];
             $requestHasImage ? $updatedData['about_image'] = $data['about_image'] : null;
 
-            aboutModel::findOrFail($request->id)->update($updatedData);
-            return response(['msg' => 'Updated Successfully'], 200);
+            if (!empty($request->id)) {
+                aboutModel::findOrFail($request->id)->update($updatedData);
+            } else {
+                aboutModel::create($updatedData);
+            }
+
+            return response(['msg' => 'Saved Successfully'], 200);
         }catch (ModelNotFoundException $exp){
-            toastr()->error('Failed to update.');
-            return redirect()->back();
+            return response(['msg' => 'Failed to save.'], 500);
         }
     }
 }

@@ -1,83 +1,120 @@
 
 @extends('layouts.app')
 
-@section('PageTitle', 'Blog Categories')
+@section('PageTitle', __('messages.manage_blog_categories'))
 
 @section('css')
-    <!-- summernote -->
-    <link rel="stylesheet" href="{{asset('backend/assets')}}/plugins/summernote/summernote-bs4.min.css">
-    <!-- CodeMirror -->
-    <link rel="stylesheet" href="{{asset('backend/assets')}}/plugins/codemirror/codemirror.css">
-    <link rel="stylesheet" href="{{asset('backend/assets')}}/plugins/codemirror/theme/monokai.css">
-    <!-- SimpleMDE -->
-    <link rel="stylesheet" href="{{asset('backend/assets')}}/plugins/simplemde/simplemde.min.css">
+    <!-- DataTables -->
+    <link rel="stylesheet" href="{{asset('backend/assets/plugins/datatables-bs4/css/dataTables.bootstrap4.min.css')}}">
+    <link rel="stylesheet" href="{{asset('backend/assets/plugins/datatables-responsive/css/responsive.bootstrap4.min.css')}}">
 @endsection
 
 @section('content')
-    <!-- Content Header (Page header) -->
+    <!-- Content Header -->
     <section class="content-header">
         <div class="container-fluid">
             <div class="row mb-2">
                 <div class="col-sm-6">
-                    <h1>Add Category</h1>
+                    <h1>{{ __('messages.manage_blog_categories') }}</h1>
                 </div>
             </div>
-        </div><!-- /.container-fluid -->
+        </div>
     </section>
 
     <!-- Main content -->
     <section class="content">
         <div class="row">
-            <div class="col-md-12">
+            <!-- Add Category Form -->
+            <div class="col-md-4">
                 <div class="card card-primary">
                     <div class="card-header">
-
-                        <div class="card-tools">
-                            <button type="button" class="btn btn-tool" data-card-widget="collapse" title="Collapse">
-                                <i class="fas fa-minus"></i>
-                            </button>
-                        </div>
+                        <h3 class="card-title">{{ __('messages.add_new_category') }}</h3>
                     </div>
                     <div class="card-body">
-                        <form id="blog_category_form" action="{{route('blog-category-create')}}"
-                              method="post"
-                              enctype="multipart/form-data">
+                        <form id="blog_category_form" action="{{route('blog-category-create')}}" method="post">
                             @csrf
                             <div class="form-group">
-                                <label for="category_name">Category Name</label>
+                                <label for="category_name">{{ __('messages.category_name') }}</label>
                                 <input name="category_name" type="text" id="category_name" class="form-control"
-                                >
+                                       placeholder="{{ __('messages.enter_category_name') }}">
                                 <small style="color: #e20000" class="error" id="category_name-error"></small>
                             </div>
-                            <input type="submit" class="col-md-2 btn btn-block btn-outline-info" />
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-plus mr-1"></i> {{ __('messages.add_category') }}
+                            </button>
                         </form>
-
                     </div>
-                    <!-- /.card-body -->
                 </div>
-                <!-- /.card -->
+            </div>
+
+            <!-- Category List -->
+            <div class="col-md-8">
+                <div class="card card-success">
+                    <div class="card-header">
+                        <h3 class="card-title">{{ __('messages.blog_categories') }}</h3>
+                    </div>
+                    <div class="card-body">
+                        @if(isset($categories) && count($categories) > 0)
+                            <table id="categoryTable" class="table table-bordered table-striped">
+                                <thead>
+                                <tr>
+                                    <th style="width: 40px">#</th>
+                                    <th>{{ __('messages.name') }}</th>
+                                    <th style="width: 180px">{{ __('messages.actions') }}</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                @foreach($categories as $key => $item)
+                                    <tr class="row-id-{{$item->id}}" id="row-{{$item->id}}">
+                                        <td>{{$loop->index + 1}}</td>
+                                        <td>
+                                            <span class="category-name-display" id="display-{{$item->id}}">{{$item->name}}</span>
+                                            <input type="text" class="form-control category-name-edit d-none"
+                                                   id="edit-input-{{$item->id}}" value="{{$item->name}}">
+                                        </td>
+                                        <td>
+                                            <!-- Edit / Save buttons -->
+                                            <button class="btn btn-sm btn-info edit-btn" data-id="{{$item->id}}" title="Edit">
+                                                <i class="fas fa-edit"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-success save-btn d-none" data-id="{{$item->id}}" title="Save">
+                                                <i class="fas fa-check"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-secondary cancel-btn d-none" data-id="{{$item->id}}" title="Cancel">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                            <!-- Delete button -->
+                                            <button class="btn btn-sm btn-danger delete-btn" data-id="{{$item->id}}" title="Delete">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                @endforeach
+                                </tbody>
+                            </table>
+                        @else
+                            <p class="text-muted">{{ __('messages.no_categories_yet') }}</p>
+                        @endif
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 @endsection
 
-
 @section('AjaxScript')
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
     <script type="text/javascript">
         $(document).ready(function(){
+
+            // ── ADD CATEGORY ──
             $('#blog_category_form').on('submit', function(event){
                 event.preventDefault();
-                // remove errors if the conditions are true
-                $('#blog_category_form *').filter(':input.is-invalid').each(function(){
-                    this.classList.remove('is-invalid');
-                });
-                $('#blog_category_form *').filter('.error').each(function(){
-                    this.innerHTML = '';
-                });
+                $('#blog_category_form *').filter(':input.is-invalid').each(function(){ this.classList.remove('is-invalid'); });
+                $('#blog_category_form *').filter('.error').each(function(){ this.innerHTML = ''; });
+
                 $.ajax({
                     url: "{{route('blog-category-create')}}",
                     method: 'POST',
@@ -86,61 +123,103 @@
                     contentType: false,
                     cache: false,
                     processData: false,
-                    success : function(response)
-                    {
-                        // remove errors if the conditions are true
-                        $('#blog_category_form *').filter(':input.is-invalid').each(function(){
-                            this.classList.remove('is-invalid');
-                        });
-                        $('#blog_category_form *').filter('.error').each(function(){
-                            this.innerHTML = '';
-                        });
-                        Swal.fire({
-                            icon: 'success',
-                            title: response.msg,
-                            showDenyButton: false,
-                            showCancelButton: false,
-                            confirmButtonText: 'OK'
-                        }).then((result) => {
-                            window.location.reload();
-                        });
+                    success: function(response){
+                        Swal.fire({ icon: 'success', title: response.msg, confirmButtonText: 'OK' })
+                            .then(() => { location.reload(); });
                     },
-                    error: function(response) {
+                    error: function(response){
                         var res = $.parseJSON(response.responseText);
-                        $.each(res.errors, function (key, err){
+                        $.each(res.errors, function(key, err){
                             $('#' + key + '-error').text(err[0]);
-                            $('#' + key ).addClass('is-invalid');
+                            $('#' + key).addClass('is-invalid');
                         });
                     }
                 });
             });
-        });
 
+            // ── INLINE EDIT ──
+            $('.edit-btn').click(function(){
+                var id = $(this).data('id');
+                $('#display-' + id).addClass('d-none');
+                $('#edit-input-' + id).removeClass('d-none');
+                $(this).addClass('d-none');
+                $('#row-' + id + ' .save-btn').removeClass('d-none');
+                $('#row-' + id + ' .cancel-btn').removeClass('d-none');
+            });
+
+            $('.cancel-btn').click(function(){
+                var id = $(this).data('id');
+                $('#edit-input-' + id).addClass('d-none').val($('#display-' + id).text());
+                $('#display-' + id).removeClass('d-none');
+                $(this).addClass('d-none');
+                $('#row-' + id + ' .save-btn').addClass('d-none');
+                $('#row-' + id + ' .edit-btn').removeClass('d-none');
+            });
+
+            $('.save-btn').click(function(){
+                var id = $(this).data('id');
+                var newName = $('#edit-input-' + id).val();
+
+                $.ajax({
+                    type: 'POST',
+                    url: '{{route("blog-category-update")}}',
+                    data: { '_token': '{{csrf_token()}}', 'id': id, 'name': newName },
+                    success: function(response){
+                        Swal.fire({ icon: 'success', title: response.msg })
+                            .then(() => { location.reload(); });
+                    },
+                    error: function(response){
+                        var res = $.parseJSON(response.responseText);
+                        var msg = res.errors ? Object.values(res.errors).flat().join('\n') : res.message;
+                        Swal.fire({ icon: 'error', title: 'Error', text: msg });
+                    }
+                });
+            });
+
+            // ── DELETE ──
+            $('.delete-btn').click(function(){
+                var id = $(this).data('id');
+                Swal.fire({
+                    title: 'Are you sure?',
+                    text: 'This category will be permanently deleted.',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    confirmButtonText: 'Yes, delete it!'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        $.ajax({
+                            type: 'POST',
+                            url: '{{route("blog-category-remove")}}',
+                            data: { '_token': '{{csrf_token()}}', 'id': id },
+                            success: function(response){
+                                Swal.fire({ icon: 'success', title: response.msg })
+                                    .then(() => { $('.row-id-' + id).remove(); });
+                            },
+                            error: function(response){
+                                var res = $.parseJSON(response.responseText);
+                                Swal.fire({ icon: 'error', title: 'Cannot Delete', text: res.msg });
+                            }
+                        });
+                    }
+                });
+            });
+
+        });
     </script>
 @endsection
 
 @section('js')
-    <script type="text/javascript">
-
-        $(document).ready(function(){
-            $('#image').change(function(e){
-                var reader = new FileReader();
-                reader.onload = function(e){
-                    $('#show_image').attr('src',e.target.result);
-                }
-                reader.readAsDataURL(e.target.files['0']);
-            });
-        });
-    </script>
-    <!-- Summernote -->
-    <script src="{{asset('backend/assets')}}/plugins/summernote/summernote-bs4.min.js"></script>
-
-    <!-- Page specific script -->
+    <!-- DataTables -->
+    <script src="{{asset('backend/assets/plugins/datatables/jquery.dataTables.min.js')}}"></script>
+    <script src="{{asset('backend/assets/plugins/datatables-bs4/js/dataTables.bootstrap4.min.js')}}"></script>
+    <script src="{{asset('backend/assets/plugins/datatables-responsive/js/dataTables.responsive.min.js')}}"></script>
+    <script src="{{asset('backend/assets/plugins/datatables-responsive/js/responsive.bootstrap4.min.js')}}"></script>
     <script>
         $(function () {
-            // Summernote
-            $('#summernote').summernote()
-
-        })
+            $("#categoryTable").DataTable({
+                "responsive": true, "lengthChange": false, "autoWidth": false, "paging": false
+            });
+        });
     </script>
 @endsection

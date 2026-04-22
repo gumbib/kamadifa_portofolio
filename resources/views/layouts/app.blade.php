@@ -1,9 +1,9 @@
 @php
     $needsAjax = true;
-    $float = LaravelLocalization::getCurrentLocaleDirection() == 'rtl' ? 'left' : 'right';
+    $float = 'right';
 @endphp
     <!DOCTYPE html>
-<html lang="en" dir="{{ LaravelLocalization::getCurrentLocaleDirection() }}">
+<html lang="{{ app()->getLocale() }}" dir="ltr">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">

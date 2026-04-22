@@ -12,11 +12,11 @@
             <div class="row justify-content-center">
                 <div class="col-xl-6 col-lg-8 col-md-10">
                     <div class="breadcrumb__wrap__content">
-                        <h2 class="title">About me</h2>
+                        <h2 class="title">Tentang Kami</h2>
                         <nav aria-label="breadcrumb">
                             <ol class="breadcrumb">
                                 <li class="breadcrumb-item"><a href="/">Home</a></li>
-                                <li class="breadcrumb-item active" aria-current="page">About Me</li>
+                                <li class="breadcrumb-item active" aria-current="page">Tentang Kami</li>
                             </ol>
                         </nav>
                     </div>
@@ -42,7 +42,7 @@
             <div class="row align-items-center">
                 <div class="col-lg-6">
                     <div class="about__image">
-                        <img style="height: 543px; width: 660px" src="{{url('uploads/images/about/' . $data->about_image)}}"
+                        <img style="height: 543px; width: 660px" src="{{url('uploads/images/about/' . ($data?->about_image ?? 'no_image.jpg'))}}"
                              alt="about
                     image">
                     </div>
@@ -50,18 +50,18 @@
                 <div class="col-lg-6">
                     <div class="about__content">
                         <div class="section__title">
-                            <span class="sub-title">About me</span>
-                            <h2 class="title">{{$data->title}}</h2>
+                            <span class="sub-title">Tentang Kami</span>
+                            <h2 class="title">{{$data?->title}}</h2>
                         </div>
                         <div class="about__exp">
                             <div class="about__exp__icon">
                                 <img src="{{asset('frontend')}}/assets/img/icons/about_icon.png" alt="">
                             </div>
                             <div class="about__exp__content">
-                                <p><span>{{$data->sub_title}}</p>
+                                <p><span>{{$data?->sub_title}}</p>
                             </div>
                         </div>
-                        <p class="desc">{{$data->description}}</p>
+                        <p class="desc">{{$data?->description}}</p>
                         <!-- <a href="about.html" class="btn">Download my resume</a> -->
                     </div>
                 </div>
@@ -89,7 +89,7 @@
                         </ul>
                         <div class="tab-content" id="myTabContent">
                             <div class="tab-pane fade show active" id="about" role="tabpanel" aria-labelledby="about-tab">
-                                {!! $data->long_description !!}
+                                {!! $data?->long_description !!}
                             </div>
                             <!-- <div class="tab-pane fade" id="skills" role="tabpanel" aria-labelledby="skills-tab">
                                 <div class="about__skill__wrap">

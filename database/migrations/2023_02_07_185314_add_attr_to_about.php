@@ -14,7 +14,7 @@ return new class extends Migration
     public function up()
     {
         Schema::table('about', function (Blueprint $table) {
-            $table->text('long_description');
+            $table->text('long_description')->nullable();
         });
     }
 

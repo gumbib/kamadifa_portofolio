@@ -3,6 +3,7 @@
 $data = aboutModel::all()->first();
 @endphp
 
+@if($data)
 <section id="aboutSection" class="about">
     <div class="container">
         <div class="row align-items-center">
@@ -26,9 +27,24 @@ $data = aboutModel::all()->first();
                         </div>
                     </div>
                     <p class="desc">{{$data->description}} </p>
-                    <a href="about.html" class="btn">Download my resume</a>
+
                 </div>
             </div>
         </div>
     </div>
 </section>
+@else
+<section id="aboutSection" class="about">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <div class="section__title">
+                    <span class="sub-title">About</span>
+                    <h2 class="title">Tentang Kami</h2>
+                </div>
+                <p>Informasi tentang kami belum diatur. Silakan tambahkan melalui admin dashboard.</p>
+            </div>
+        </div>
+    </div>
+</section>
+@endif

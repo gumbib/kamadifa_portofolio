@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Tuna Laras (Emotional/Behavioral Disability) - Clean heart with pulse -->
+  <rect width="160" height="160" fill="white"/>
+  <!-- Heart outline -->
+  <path d="M80 130 C80 130 25 95 25 58 C25 40 38 28 55 28 C65 28 73 33 80 42 C87 33 95 28 105 28 C122 28 135 40 135 58 C135 95 80 130 80 130Z" fill="none" stroke="#0054FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Heartbeat/pulse line -->
+  <polyline points="38,75 55,75 62,58 72,92 80,68 88,82 95,72 105,75 122,75" fill="none" stroke="#0054FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

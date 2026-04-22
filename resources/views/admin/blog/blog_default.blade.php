@@ -8,27 +8,27 @@
 
 @endsection
 
-@section('PageTitle', 'Blog')
+@section('PageTitle', __('messages.blog'))
 
 @section('content')
     <div class="card card-success">
         <div class="card-header">
-            <h3 class="card-title">Blog Posts list</h3>
+            <h3 class="card-title">{{ __('messages.blog_posts_list') }}</h3>
         </div>
         <!-- /.card-header -->
         <div class="card-body">
             @if(count($data) > 0)
-                <a href="{{route('blog-add')}}" class="btn btn-warning"><i class="fas fa-plus"></i>&nbsp;Add</a>
+                <a href="{{route('blog-add')}}" class="btn btn-warning"><i class="fas fa-plus"></i>&nbsp;{{ __('messages.add') }}</a>
 
                 <br/><br/>
                 <table id="example1" class="table table-bordered table-striped" >
                     <thead>
                     <tr>
                         <th>#</th>
-                        <th>Post Title</th>
-                        <th>Category</th>
-                        <th>Post Image</th>
-                        <th>Controls</th>
+                        <th>{{ __('messages.post_title') }}</th>
+                        <th>{{ __('messages.category') }}</th>
+                        <th>{{ __('messages.post_image') }}</th>
+                        <th>{{ __('messages.controls') }}</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -56,10 +56,10 @@
                     </tbody>
                 </table>
             @else
-                <h2>No data found, add some posts !</h2>
+                <h2>{{ __('messages.no_blog_data') }}</h2>
                 <a href="{{route('blog-add')}}" class="btn btn-success"><i class="fas
                 fa-plus"></i>&nbsp;
-                    Add</a>
+                    {{ __('messages.add') }}</a>
             @endif
         </div>
         <!-- /.card-body -->

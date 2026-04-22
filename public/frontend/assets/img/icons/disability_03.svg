@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Tuna Daksa (Physical Disability) - Clean wheelchair user -->
+  <rect width="160" height="160" fill="white"/>
+  <!-- Head -->
+  <circle cx="72" cy="30" r="10" fill="#0054FF"/>
+  <!-- Body -->
+  <line x1="72" y1="40" x2="72" y2="75" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Arm -->
+  <line x1="72" y1="55" x2="95" y2="55" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Lap -->
+  <line x1="72" y1="75" x2="55" y2="95" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Wheelchair wheel -->
+  <circle cx="62" cy="105" r="25" fill="none" stroke="#0054FF" stroke-width="4"/>
+  <!-- Small front wheel -->
+  <circle cx="105" cy="110" r="6" fill="none" stroke="#0054FF" stroke-width="3"/>
+  <!-- Seat back + handle -->
+  <path d="M95 55 L95 80 L100 80" fill="none" stroke="#0054FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Footrest -->
+  <line x1="95" y1="80" x2="105" y2="104" stroke="#0054FF" stroke-width="3" stroke-linecap="round"/>
+</svg>

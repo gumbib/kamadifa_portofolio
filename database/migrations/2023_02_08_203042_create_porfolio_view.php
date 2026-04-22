@@ -14,6 +14,7 @@ return new class extends Migration
      */
     public function up()
     {
+        DB::statement("DROP VIEW IF EXISTS portfolio_projects_view");
         DB::statement("
         CREATE VIEW portfolio_projects_view AS
         SELECT portfolio.id as Portfolio_id, category_id, title, image, description, category_name, `portfolio_category`.id as categoryId FROM `portfolio`

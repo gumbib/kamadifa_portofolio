@@ -11,7 +11,7 @@
             <form action="{{route('logout')}}" method="POST">
                 @csrf
                 <a  class="nav-link" href="{{route('logout')}}" onclick="event.preventDefault();
-                                               this.closest('form').submit(); ">Logout</a>
+                                               this.closest('form').submit(); ">{{ __('messages.logout') }}</a>
             </form>
         </li>
     </ul>
@@ -24,9 +24,9 @@
                 <i class="fas fa-search"></i>
             </a>
             <div class="navbar-search-block">
-                <form class="form-inline">
+                <form class="form-inline" action="{{ route('admin.search') }}" method="GET">
                     <div class="input-group input-group-sm">
-                        <input class="form-control form-control-navbar" type="search" placeholder="Search" aria-label="Search">
+                        <input class="form-control form-control-navbar" type="search" name="q" placeholder="{{ __('messages.search') }}" aria-label="{{ __('messages.search') }}">
                         <div class="input-group-append">
                             <button class="btn btn-navbar" type="submit">
                                 <i class="fas fa-search"></i>
@@ -37,6 +37,21 @@
                         </div>
                     </div>
                 </form>
+            </div>
+        </li>
+
+        <li class="nav-item dropdown">
+            @php $adminLocale = session('admin_locale', config('app.locale')); @endphp
+            <a class="nav-link" data-toggle="dropdown" href="#">
+                <i class="fas fa-globe"></i> {{ strtoupper($adminLocale) }}
+            </a>
+            <div class="dropdown-menu dropdown-menu-right p-0">
+                <a href="{{ route('lang.admin', 'id') }}" class="dropdown-item {{ $adminLocale == 'id' ? 'active' : '' }}">
+                    Indonesia
+                </a>
+                <a href="{{ route('lang.admin', 'en') }}" class="dropdown-item {{ $adminLocale == 'en' ? 'active' : '' }}">
+                    English
+                </a>
             </div>
         </li>
 

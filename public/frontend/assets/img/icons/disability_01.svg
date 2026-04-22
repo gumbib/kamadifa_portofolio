@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Tuna Netra (Visual Impairment) - Clean eye with slash -->
+  <rect width="160" height="160" fill="white"/>
+  <!-- Eye shape -->
+  <path d="M30 80 Q80 45 130 80 Q80 115 30 80Z" fill="none" stroke="#0054FF" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Pupil -->
+  <circle cx="80" cy="80" r="14" fill="#0054FF" opacity="0.85"/>
+  <circle cx="80" cy="80" r="7" fill="white"/>
+  <!-- Diagonal slash -->
+  <line x1="45" y1="110" x2="115" y2="50" stroke="#0054FF" stroke-width="4" stroke-linecap="round"/>
+</svg>

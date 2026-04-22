@@ -41,23 +41,27 @@ class homeBannerController extends Controller
             $requestHasImage = true;
         }
 
-        // update
+        // update or create
         try {
-            homeBannerModel::findOrFail($data['id'])->update([
+            $updateData = [
                 'title' => $data['title'],
                 'video_url' => $data['video_url'],
                 'bio_description' => $data['bio_description']
-            ]);
+            ];
 
             if ($requestHasImage){
-                homeBannerModel::findOrFail($data['id'])->update([
-                    'banner_image' => $data['banner_image'],
-                ]);
+                $updateData['banner_image'] = $data['banner_image'];
             }
-            return response(['msg' =>'Updated Successfully.'], 200);
+
+            if (!empty($data['id'])) {
+                homeBannerModel::findOrFail($data['id'])->update($updateData);
+            } else {
+                homeBannerModel::create($updateData);
+            }
+
+            return response(['msg' =>'Saved Successfully.'], 200);
         } catch (ModelNotFoundException $exp){
-            toastr()->error('Failed to update.');
-            return redirect()->back();
+            return response(['msg' => 'Failed to save.'], 500);
         }
 
 

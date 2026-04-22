@@ -8,12 +8,12 @@
 
 @endsection
 
-@section('PageTitle', 'Contact Us')
+@section('PageTitle', __('messages.contact_messages'))
 
 @section('content')
     <div class="card card-success">
         <div class="card-header">
-            <h3 class="card-title">Contact messages</h3>
+            <h3 class="card-title">{{ __('messages.contact_list') }}</h3>
         </div>
         <!-- /.card-header -->
         <div class="card-body">
@@ -23,12 +23,12 @@
                     <thead>
                     <tr>
                         <th>#</th>
-                        <th>Name</th>
-                        <th>Email</th>
-                        <th>Subject</th>
-                        <th>Message</th>
-                        <th>Address</th>
-                        <th>Delete ?</th>
+                        <th>{{ __('messages.name') }}</th>
+                        <th>{{ __('messages.email') }}</th>
+                        <th>{{ __('messages.subject') }}</th>
+                        <th>{{ __('messages.message') }}</th>
+                        <th>{{ __('messages.address') }}</th>
+                        <th>{{ __('messages.delete') }}?</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -53,7 +53,7 @@
                     </tbody>
                 </table>
             @else
-                <h2>No Messages !</h2>
+                <h2>{{ __('messages.no_messages') }}</h2>
             @endif
         </div>
         <!-- /.card-body -->

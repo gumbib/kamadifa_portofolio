@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('PageTitle', 'About')
+@section('PageTitle', __('messages.about_info'))
 
 @section('css')
     <!-- summernote -->
@@ -19,7 +19,7 @@
         <div class="container-fluid">
             <div class="row mb-2">
                 <div class="col-sm-6">
-                    <h1>About Info</h1>
+                    <h1>{{ __('messages.about_info') }}</h1>
                 </div>
             </div>
         </div><!-- /.container-fluid -->
@@ -43,55 +43,55 @@
                               method="post"
                               enctype="multipart/form-data">
                             @csrf
-                            <input type="text" value="{{$data? $data->id : 0}}" name="id" hidden/>
+                            <input type="text" value="{{$data? $data->id : ''}}" name="id" hidden/>
                             <div class="form-group">
-                                <label for="title">Title</label>
+                                <label for="title">{{ __('messages.title') }}</label>
                                 <input name="title" type="text" id="title" class="form-control"
-                                       value="{{$data? $data->title : 0}}">
+                                       value="{{$data? $data->title : ''}}">
                                 <small style="color: #e20000" class="error" id="title-error"></small>
                             </div>
                             <div class="form-group">
-                                <label for="subtitle">Sub Title</label>
+                                <label for="subtitle">{{ __('messages.sub_title') }}</label>
                                 <input name="sub_title" type="text" id="subtitle" class="form-control"
-                                       value="{{$data->sub_title}}">
+                                       value="{{$data?->sub_title}}">
                                 <small style="color: #e20000" class="error" id="sub_title-error"></small>
                             </div>
                             <div class="form-group">
-                                <label for="inputDescription">Description</label>
+                                <label for="inputDescription">{{ __('messages.description') }}</label>
                                 <textarea name="about_description" id="inputDescription" class="form-control"
-                                          rows="4">{{$data->description}}</textarea>
+                                          rows="4">{{$data?->description}}</textarea>
                                 <small style="color: #e20000" class="error" id="about_description-error"></small>
 
                             </div>
 
                             <div class="form-group">
-                                <label for="summernote">Long Description</label>
+                                <label for="summernote">{{ __('messages.long_description') }}</label>
                                 <textarea rows="4" name="long_description" id="summernote" style="display: none;">
-                                    {{ $data->long_description}}
+                                    {{ $data?->long_description}}
                                 </textarea>
                                 <small style="color: #e20000" class="error" id="long_description-error"></small>
                             </div>
 
                             <div class="form-group">
-                                <label for="about_image">Image</label>
+                                <label for="about_image">{{ __('messages.image') }}</label>
                                 <div class="input-group">
                                     <div class="custom-file">
                                         <input name="about_image" type="file" class="custom-file-input"
                                                id="about_image" >
                                         <small style="color: #e20000" class="error" id="about_image-error"></small>
 
-                                        <label class="custom-file-label" for="about_image">Choose image</label>
+                                        <label class="custom-file-label" for="about_image">{{ __('messages.choose_image') }}</label>
 
                                     </div>
                                     <div class="input-group-append">
-                                        <span class="input-group-text">Upload</span>
+                                        <span class="input-group-text">{{ __('messages.upload') }}</span>
                                     </div>
                                 </div>
 
                             </div>
                             <div class="form-group" style="max-width: 150px">
                                 <small style="color: #e20000" class="error" id="image-error"></small>
-                                <img id="show_image" class="img-fluid mb-3" src="{{ !empty($data->about_image) ? url
+                                <img id="show_image" class="img-fluid mb-3" src="{{ !empty($data?->about_image) ? url
                                 ("uploads/images/about/" . $data->about_image):url
                                 ("uploads/images/no_image.jpg")
                                 }}" alt="Photo"
@@ -150,7 +150,14 @@
                             showCancelButton: false,
                             confirmButtonText: 'OK'
                         }).then((result) => {
-                            window.location.reload();
+                            // Reset form fields
+                            $('#about_form')[0].reset();
+                            // Reset Summernote editor
+                            $('#summernote').summernote('reset');
+                            // Clear image preview
+                            $('#show_image').attr('src', '');
+                            // Reset file input label
+                            $('.custom-file-label').text('Choose image');
                         });
                     },
                     error: function(response) {

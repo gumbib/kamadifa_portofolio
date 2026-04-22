@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('PageTitle', 'Edit Blog')
+@section('PageTitle', __('messages.edit_blog'))
 
 @section('css')
     <!-- summernote -->
@@ -19,7 +19,7 @@
         <div class="container-fluid">
             <div class="row mb-2">
                 <div class="col-sm-6">
-                    <h1>Modify blog post</h1>
+                    <h1>{{ __('messages.modify_blog') }}</h1>
                 </div>
             </div>
         </div><!-- /.container-fluid -->
@@ -46,14 +46,14 @@
 
                             <input type="text" class="form-control" name="id" value="{{$data->id}}" hidden>
                             <div class="form-group">
-                                <label for="post_title">Post title</label>
+                                <label for="post_title">{{ __('messages.post_title') }}</label>
                                 <input name="post_title" type="text" id="post_title" class="form-control"
                                        value="{{$data->title}}">
 
                                 <small style="color: #e20000" class="error" id="post_title-error"></small>
                             </div>
                             <div class="form-group">
-                                <label>Category</label>
+                                <label>{{ __('messages.category') }}</label>
                                 <select class="form-control" name="category">
                                     @foreach($categories as $category)
                                         <option value="{{ $category->id  }}" {{$category->id === $data->category_id ?
@@ -66,7 +66,7 @@
                                 <small style="color: #e20000" class="error" id="category-error"></small>
                             </div>
                             <div class="form-group">
-                                <label for="inputDescription">Description</label>
+                                <label for="inputDescription">{{ __('messages.description') }}</label>
                                 <textarea name="post_description" class="form-control"
                                           rows="4" id="summernote" style="display: none;
                                           ">{{$data->post_description}}</textarea>
@@ -75,18 +75,18 @@
                             </div>
 
                             <div class="form-group">
-                                <label for="image">Project Image</label>
+                                <label for="image">{{ __('messages.post_image') }}</label>
                                 <div class="input-group">
                                     <div class="custom-file">
                                         <input name="image" type="file" class="custom-file-input"
                                                id="image" >
                                         <small style="color: #e20000" class="error" id="image-error"></small>
 
-                                        <label class="custom-file-label" for="image">Choose image</label>
+                                        <label class="custom-file-label" for="image">{{ __('messages.choose_image') }}</label>
 
                                     </div>
                                     <div class="input-group-append">
-                                        <span class="input-group-text">Upload</span>
+                                        <span class="input-group-text">{{ __('messages.upload') }}</span>
                                     </div>
                                 </div>
 
@@ -150,7 +150,14 @@
                             showCancelButton: false,
                             confirmButtonText: 'OK'
                         }).then((result) => {
-                            window.location.reload();
+                            // Reset form fields
+                            $('#blog_form')[0].reset();
+                            // Reset Summernote editor
+                            $('#summernote').summernote('reset');
+                            // Clear image preview
+                            $('#show_image').attr('src', '');
+                            // Reset file input label
+                            $('.custom-file-label').text('Choose image');
                         });
                     },
                     error: function(response) {

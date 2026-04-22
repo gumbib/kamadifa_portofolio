@@ -24,7 +24,7 @@ class blogCategoryRequest extends FormRequest
     public function rules()
     {
         return [
-            'category_name' => ['required', 'string', 'alpha', 'max:150']
+            'category_name' => ['required', 'string', 'max:150', 'unique:blog_category,name']
         ];
     }
 }

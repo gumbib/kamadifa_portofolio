@@ -21,38 +21,36 @@
                                     {{-- 1. HOME TAB --}}
                                     {{-- Aktif jika route bernama 'home' --}}
                                     <li class="{{ Route::is('home') ? 'active' : '' }}">
-                                        <a href="{{ route('home') }}">Home</a>
+                                        <a href="{{ route('home') }}">{{ __('messages.home') }}</a>
                                     </li>
 
                                     {{-- 2. ABOUT TAB --}}
-                                    {{-- Aktif jika route bernama 'about-full-page' (dari file about.php) --}}
+                                    {{-- Aktif jika route bernama 'about-full-page' --}}
                                     <li class="{{ Route::is('about-full-page') ? 'active' : '' }}">
-                                        <a href="{{ route('about-full-page') }}">About</a>
+                                        <a href="{{ route('about-full-page') }}">{{ __('messages.about') }}</a>
                                     </li>
 
                                     {{-- 3. PORTFOLIO TAB --}}
                                     {{-- Aktif jika route 'portfolio-full-page' ATAU halaman detail portfolio apapun --}}
-                                    <li class="menu-item-has-children {{ Route::is('portfolio-full-page') || Route::is('portfolio-details*') ? 'active' : '' }}">
-                                        <a href="#">Portfolio</a>
-                                        <ul class="sub-menu">
-                                            <li>
-                                                <a href="{{ route('portfolio-full-page') }}">Portfolio</a>
-                                            </li>
-                                            <li>
-                                                <a href="{{ route('portfolio-details-page-latest') }}">Portfolio Details</a>
-                                            </li>
-                                        </ul>
+                                    <li class="{{ Route::is('portfolio-full-page') || Route::is('portfolio-details*') ? 'active' : '' }}">
+                                        <a href="{{ route('portfolio-full-page') }}">{{ __('messages.portfolio') }}</a>
                                     </li>
 
-                                    {{-- 4. CONTACT TAB --}}
-                                    {{-- Aktif jika route bernama 'contact' (dari file contact.php) --}}
-                                    <li class="{{ Route::is('contact') ? 'active' : '' }}">
-                                        <a href="{{ route('contact') }}">Contact</a>
+                                    {{-- 4. BERITA TAB --}}
+                                    {{-- Aktif jika route bernama 'blog.list' (dari file blog.php) --}}
+                                    <li class="{{ Route::is('blog.list') ? 'active' : '' }}">
+                                        <a href="{{ route('blog.list') }}">{{ __('messages.blog') }}</a>
+                                    </li>
+
+                                    {{-- 5. PENGHARGAAN TAB --}}
+                                    {{-- Aktif jika route bernama 'award.list' (dari file award.php) --}}
+                                    <li class="{{ Route::is('award.list') ? 'active' : '' }}">
+                                        <a href="{{ route('award.list') }}">{{ __('messages.awards') }}</a>
                                     </li>
                                 </ul>
                             </div>
                             <div class="header__btn d-none d-md-block">
-                                <a href="/contact" class="btn">Contact me</a>
+                                <a href="/contact" class="btn">{{ __('messages.contact') }}</a>
                             </div>
                         </nav>
                     </div>

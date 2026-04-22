@@ -8,18 +8,19 @@ use App\Models\portfolioModel;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 
-// back-end routes
-Route::middleware(['auth', 'verified'])->prefix('admin')->controller(contactController::class)->group(function (){
-    Route::view('contact', 'admin.contact.contact_default',
-        ['data' => contactModel::all()])->name('contact-show');
+// back-end routes (admin only)
+Route::middleware(['auth'])->prefix('admin')->controller(contactController::class)->group(function (){
+    Route::get('contact', function () {
+        return view('admin.contact.contact_default', ['data' => contactModel::all()]);
+    })->name('contact-show');
     Route::post('contact_remove', 'contactRemove')->name('contact-remove');
-    Route::post('contact_create', 'contactCreate')->name('contact-create');
 });
 
-// front-end routes
+// front-end routes (public)
 Route::controller(contactController::class)->group(function (){
 
     Route::view('/contact', 'frontend.pages.contact_us.contact')
         ->name('contact');
+    Route::post('contact_create', 'contactCreate')->name('contact-create');
 
 });

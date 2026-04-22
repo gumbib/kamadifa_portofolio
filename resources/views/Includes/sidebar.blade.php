@@ -24,7 +24,7 @@
         <!-- SidebarSearch Form -->
         <div class="form-inline">
             <div class="input-group" data-widget="sidebar-search">
-                <input class="form-control form-control-sidebar" type="search" placeholder="Search" aria-label="Search">
+                <input class="form-control form-control-sidebar" type="search" placeholder="{{ __('messages.search') }}" aria-label="{{ __('messages.search') }}">
                 <div class="input-group-append">
                     <button class="btn btn-sidebar">
                         <i class="fas fa-search fa-fw"></i>
@@ -37,12 +37,21 @@
         <nav class="mt-2">
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
 
+                <li class="nav-item">
+                    <a href="{{ route('dashboard') }}" class="nav-link {{ request()->routeIs('dashboard') ? 'active' : '' }}">
+                        <i class="nav-icon fas fa-tachometer-alt"></i>
+                        <p>{{ __('messages.summary') }}</p>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
 
                 <li class="nav-item">
                     <a class="nav-link">
-
+                        <i class="nav-icon fas fa-image"></i>
                         <p>
-                            Home Banner
+                            {{ __('messages.home_banner') }}
                             <i class="right fas fa-angle-left"></i>
                         </p>
                     </a>
@@ -50,7 +59,7 @@
                         <li class="nav-item">
                             <a href="{{route('show-home-banner')}}" class="nav-link ">
 
-                                <p>Edit</p>
+                                <p>{{ __('messages.edit') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -61,9 +70,9 @@
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                 <li class="nav-item">
                     <a class="nav-link">
-
+                        <i class="nav-icon fas fa-info-circle"></i>
                         <p>
-                            About Info
+                            {{ __('messages.about_info') }}
                             <i class="right fas fa-angle-left"></i>
                         </p>
                     </a>
@@ -71,7 +80,7 @@
                         <li class="nav-item">
                             <a href="{{route('about-show')}}" class="nav-link ">
 
-                                <p>Edit</p>
+                                <p>{{ __('messages.edit') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -82,9 +91,9 @@
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                 <li class="nav-item">
                     <a class="nav-link">
-
+                        <i class="nav-icon fas fa-briefcase"></i>
                         <p>
-                            Portfolio
+                            {{ __('messages.portfolio') }}
                             <i class="right fas fa-angle-left"></i>
                         </p>
                     </a>
@@ -92,7 +101,15 @@
                         <li class="nav-item">
                             <a href="{{route('portfolio-show')}}" class="nav-link ">
 
-                                <p>Show List</p>
+                                <p>{{ __('messages.show_list') }}</p>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item">
+                            <a href="{{route('portfolio-category-add')}}" class="nav-link ">
+
+                                <p>{{ __('messages.manage_categories') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -100,7 +117,7 @@
                         <li class="nav-item">
                             <a href="{{route('portfolio-add')}}" class="nav-link ">
 
-                                <p>Add</p>
+                                <p>{{ __('messages.add_project') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -112,9 +129,9 @@
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                 <li class="nav-item">
                     <a class="nav-link">
-
+                        <i class="nav-icon fas fa-blog"></i>
                         <p>
-                            Blog
+                            {{ __('messages.blog') }}
                             <i class="right fas fa-angle-left"></i>
                         </p>
                     </a>
@@ -122,7 +139,7 @@
                         <li class="nav-item">
                             <a href="{{route('blog-show')}}" class="nav-link ">
 
-                                <p>Show Blog Posts</p>
+                                <p>{{ __('messages.show_blog_posts') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -130,7 +147,7 @@
                         <li class="nav-item">
                             <a href="{{route('blog-category-add')}}" class="nav-link ">
 
-                                <p>Add Category</p>
+                                <p>{{ __('messages.manage_categories') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -138,7 +155,7 @@
                         <li class="nav-item">
                             <a href="{{route('blog-add')}}" class="nav-link ">
 
-                                <p>Add Blog Post</p>
+                                <p>{{ __('messages.add_blog_post') }}</p>
                             </a>
                         </li>
                     </ul>
@@ -149,16 +166,34 @@
 
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                 <li class="nav-item">
-                    <a class="nav-link" href="{{route('contact-show')}}">
-
+                    <a class="nav-link">
+                        <i class="nav-icon fas fa-trophy"></i>
                         <p>
-                            Show All Messages
+                            {{ __('messages.awards') }}
+                            <i class="right fas fa-angle-left"></i>
                         </p>
                     </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item">
+                            <a href="{{route('award-show')}}" class="nav-link ">
+
+                                <p>{{ __('messages.show_list') }}</p>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item">
+                            <a href="{{route('award-add')}}" class="nav-link ">
+
+                                <p>{{ __('messages.add') }}</p>
+                            </a>
+                        </li>
+                    </ul>
 
                 </li>
 
             </ul>
+
 
         </nav>
         <!-- /.sidebar-menu -->

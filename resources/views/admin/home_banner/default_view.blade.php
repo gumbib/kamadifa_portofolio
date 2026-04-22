@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('PageTitle', 'Home Banner')
+@section('PageTitle', __('messages.home_banner'))
 
 @section('content')
     <!-- Content Header (Page header) -->
@@ -9,7 +9,7 @@
         <div class="container-fluid">
             <div class="row mb-2">
                 <div class="col-sm-6">
-                    <h1>Home Banner</h1>
+                    <h1>{{ __('messages.home_banner') }}</h1>
                 </div>
             </div>
         </div><!-- /.container-fluid -->
@@ -33,48 +33,48 @@
                               method="post"
                                enctype="multipart/form-data">
                             @csrf
-                            <input type="text" value="{{$data->id}}" name="id" hidden/>
+                            <input type="text" value="{{$data?->id}}" name="id" hidden/>
                             <div class="form-group">
-                                <label for="inputName">Title</label>
+                                <label for="inputName">{{ __('messages.title') }}</label>
                                 <input name="title" type="text" id="inputName" class="form-control"
-                                       value="{{$data->title}}">
+                                       value="{{$data?->title}}">
                                 <small style="color: #e20000" class="error" id="title-error"></small>
 
                             </div>
                             <div class="form-group">
-                                <label for="inputDescription">Bio Description</label>
+                                <label for="inputDescription">{{ __('messages.bio_description') }}</label>
                                 <textarea name="bio_description" id="inputDescription" class="form-control"
-                                          rows="4">{{$data->bio_description}}</textarea>
+                                          rows="4">{{$data?->bio_description}}</textarea>
                                 <small style="color: #e20000" class="error" id="bio_description-error"></small>
 
                             </div>
                             <div class="form-group">
-                                <label for="inputDescription">Video URL</label><br>
+                                <label for="inputDescription">{{ __('messages.video_url') }}</label><br>
                                 <input name="video_url" type="text" id="inputName" class="form-control"
-                                       value="{{$data->video_url}}">
+                                       value="{{$data?->video_url}}">
                                 <small style="color: #e20000" class="error" id="video_url-error"></small>
 
                             </div>
                             <div class="form-group">
-                                <label for="banner_image">Image</label>
+                                <label for="banner_image">{{ __('messages.image') }}</label>
                                 <div class="input-group">
                                     <div class="custom-file">
                                         <input name="banner_image" type="file" class="custom-file-input"
                                                 id="banner_image" >
                                         <small style="color: #e20000" class="error" id="banner_image-error"></small>
 
-                                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                                        <label class="custom-file-label" for="exampleInputFile">{{ __('messages.choose_image') }}</label>
 
                                     </div>
                                     <div class="input-group-append">
-                                        <span class="input-group-text">Upload</span>
+                                        <span class="input-group-text">{{ __('messages.upload') }}</span>
                                     </div>
                                 </div>
 
                             </div>
                             <div class="form-group" style="max-width: 150px">
                                 <small style="color: #e20000" class="error" id="image-error"></small>
-                                <img id="show_image" class="img-fluid mb-3" src="{{ !empty($data->banner_image) ? url
+                                <img id="show_image" class="img-fluid mb-3" src="{{ !empty($data?->banner_image) ? url
                                 ("uploads/images/home_banner/" . $data->banner_image):url
                                 ("uploads/images/home_banner/about_no_img.png")
                                 }}" alt="Photo"
@@ -133,7 +133,12 @@
                             showCancelButton: false,
                             confirmButtonText: 'OK'
                         }).then((result) => {
-                            window.location.reload();
+                            // Reset form fields
+                            $('#home_banner_form')[0].reset();
+                            // Clear image preview to default
+                            $('#show_image').attr('src', '');
+                            // Reset file input label
+                            $('.custom-file-label').text('Choose image');
                         });
                     },
                     error: function(response) {

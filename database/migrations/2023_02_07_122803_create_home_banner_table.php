@@ -17,7 +17,7 @@ return new class extends Migration
             $table->id();
             $table->string('title',150);
             $table->string('bio_description');
-            $table->string('banner_image');
+            $table->string('banner_image')->nullable();
             $table->string('video_url');
             $table->timestamps();
         });

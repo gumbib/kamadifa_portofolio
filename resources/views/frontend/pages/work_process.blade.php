@@ -4,8 +4,8 @@
         <div class="row justify-content-center">
             <div class="col-xl-6 col-lg-8">
                 <div class="section__title text-center">
-                    <span class="sub-title">Alur Kerja</span>
-                    <h2 class="title">Lorem ipsum dolor sit amet</h2>
+                    <span class="sub-title">Proses Kerja</span>
+                    <h2 class="title">Proses Kerja</h2>
                 </div>
             </div>
         </div>

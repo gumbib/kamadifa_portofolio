@@ -37,6 +37,7 @@
 
 
 
+@include('frontend.Includes.accessibility')
 @include('frontend.Includes.footer')
 @include('frontend.Includes.js')
 </body>

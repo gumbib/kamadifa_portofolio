@@ -13,15 +13,16 @@ return new class extends Migration
      */
     public function up()
     {
-        Schema::create('bolg', function (Blueprint $table) {
+        Schema::create('blog', function (Blueprint $table) {
             $table->id();
-            $table->integer('category_id');
+            $table->unsignedBigInteger('category_id');
+            $table->unsignedBigInteger('user_id')->nullable();
             $table->string('title', 150);
             $table->string('image')->nullable();
             $table->text('post_description');
-            $table->string('tags');
             $table->timestamps();
-            $table->foreign('category_id')->references('id')->on('blog_category');
+            $table->foreign('category_id')->references('id')->on('blog_category')->onDelete('cascade');
+            $table->foreign('user_id')->references('id')->on('users')->onDelete('set null');
         });
     }
 
@@ -32,6 +33,6 @@ return new class extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('bolg');
+        Schema::dropIfExists('blog');
     }
 };
