@@ -25,12 +25,12 @@
         </div>
         <div class="breadcrumb__wrap__icon">
             <ul>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
             </ul>
         </div>
     </section>
@@ -48,7 +48,7 @@
                         
                         @if($item->image)
                         <div style="width: 100%; height: 280px; overflow: hidden;">
-                            <img src="{{ url('uploads/images/awards/'.$item->image) }}" 
+                            <img loading="lazy" src="{{ url('uploads/images/awards/'.$item->image) }}" 
                                  alt="{{ $item->title }}"
                                  style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
                         </div>

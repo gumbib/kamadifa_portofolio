@@ -19,7 +19,7 @@ class MyHelpers
     /**
      * @param UploadedFile $file
      * @param string $path
-     * @return void
+     * @return string
      */
     public static function uploadFile( $file, string $path){
         // encrypt the file name
@@ -31,6 +31,33 @@ class MyHelpers
     }
 
     public static function uploadImage($image, string $relativePath): string{
-        return MyHelpers::uploadFile($image, public_path($relativePath));
+        $extension = $image->getClientOriginalExtension();
+        $encryptedName = self::encryptFileName($image->getClientOriginalName() . time());
+        $fileName = $encryptedName . '.' . $extension;
+        
+        $fullPath = public_path($relativePath);
+        if (!file_exists($fullPath)) {
+            mkdir($fullPath, 0775, true);
+        }
+        
+        try {
+            $img = \Intervention\Image\ImageManagerStatic::make($image->getRealPath());
+            
+            // Resize if width > 1920 to save bandwidth, maintaining aspect ratio
+            if ($img->width() > 1920) {
+                $img->resize(1920, null, function ($constraint) {
+                    $constraint->aspectRatio();
+                    $constraint->upsize();
+                });
+            }
+            
+            // Save with 85% quality to significantly reduce file size
+            $img->save($fullPath . '/' . $fileName, 85);
+            return $fileName;
+        } catch (\Exception $e) {
+            // Fallback for types unsupported by Intervention Image (e.g. SVG)
+            $image->move($fullPath, $fileName);
+            return $fileName;
+        }
     }
 }

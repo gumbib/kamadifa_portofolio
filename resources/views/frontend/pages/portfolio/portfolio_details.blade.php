@@ -62,12 +62,12 @@
         </div>
         <div class="breadcrumb__wrap__icon">
             <ul>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
             </ul>
         </div>
     </section>
@@ -79,7 +79,7 @@
             <div class="row">
                 <div class="col-lg-8">
                     <div class="services__details__thumb">
-                        <img src="{{ url('uploads/images/portfolio/' . $portfolio->image) }}" 
+                        <img loading="lazy" src="{{ url('uploads/images/portfolio/' . $portfolio->image) }}" 
                             alt="{{ $portfolio->title }}" 
                             style="width: 100%; object-fit: cover;">
                     </div>

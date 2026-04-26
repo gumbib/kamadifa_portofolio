@@ -25,12 +25,12 @@
         </div>
         <div class="breadcrumb__wrap__icon">
             {{-- <ul>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
-                <li><img src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon01.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon02.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon03.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon04.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon05.png" alt=""></li>
+                <li><img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/breadcrumb_icon06.png" alt=""></li>
             </ul> --}}
         </div>
     </section>
@@ -59,7 +59,7 @@
                             <div class="col-lg-6 col-md-10">
                                 <div class="portfolio__inner__thumb" style="margin: 0% !important; padding: 0% !important;">
                                     <a href="{{ route('portfolio-details-page', $project->id) }}">
-                                        <img src="{{ url('uploads/images/portfolio/' . $project->image) }}" 
+                                        <img loading="lazy" src="{{ url('uploads/images/portfolio/' . $project->image) }}" 
                                             alt="{{ $project->title }}" 
                                             style="width: 100%; height: 600px; object-fit: cover; object-position: center; border-radius: 5px;margin-top: 80px">
                                     </a>

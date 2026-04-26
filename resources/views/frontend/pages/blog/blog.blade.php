@@ -34,7 +34,7 @@
                         <div class="standard__blog__post">
                             <div class="standard__blog__thumb">
                                 <a href="{{ route('blog.details', $item->id) }}">
-                                    <img src="{{ url('uploads/images/blog/'.$item->image) }}" 
+                                    <img loading="lazy" src="{{ url('uploads/images/blog/'.$item->image) }}" 
                                          alt="{{ $item->title }}"
                                          style="width: 100%; height: 400px; object-fit: cover;">
                                 </a>
@@ -79,7 +79,7 @@
                                 <li class="rc__post__item">
                                     <div class="rc__post__thumb">
                                         <a href="{{ route('blog.details', $recent->id) }}">
-                                            <img src="{{ url('uploads/images/blog/'.$recent->image) }}" 
+                                            <img loading="lazy" src="{{ url('uploads/images/blog/'.$recent->image) }}" 
                                                  alt="{{ $recent->title }}"
                                                  style="width: 90px; height: 90px; object-fit: cover;">
                                         </a>

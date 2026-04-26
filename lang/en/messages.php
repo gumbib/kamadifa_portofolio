@@ -8,7 +8,7 @@ return [
     'home' => 'Home',
     'about' => 'About',
     'portfolio' => 'Portfolio',
-    'blog' => 'Blog',
+    'blog' => 'News',
     'awards' => 'Awards',
     'contact' => 'Contact',
     'search' => 'Search',
@@ -40,13 +40,13 @@ return [
     'about_info' => 'About Info',
     'manage_categories' => 'Manage Categories',
     'add_project' => 'Add Project',
-    'show_blog_posts' => 'Show Blog Posts',
-    'add_blog_post' => 'Add Blog Post',
+    'show_blog_posts' => 'Show News Posts',
+    'add_blog_post' => 'Add News Post',
 
     // ===================== DASHBOARD =====================
     'total_users' => 'Total Users',
     'total_categories' => 'Total Categories',
-    'total_blog_posts' => 'Total Blog Posts',
+    'total_blog_posts' => 'Total News Posts',
     'total_messages' => 'Total Messages',
     'recent_messages' => 'Recent Messages',
     'no_messages_yet' => 'No messages yet.',
@@ -56,22 +56,22 @@ return [
     'subject' => 'Subject',
     'message' => 'Message',
 
-    // ===================== BLOG =====================
-    'blog_posts_list' => 'Blog Posts List',
+    // ===================== NEWS =====================
+    'blog_posts_list' => 'News Posts List',
     'post_title' => 'Post Title',
     'post_image' => 'Post Image',
-    'add_blog' => 'Add Blog Post',
-    'edit_blog' => 'Edit Blog Post',
-    'modify_blog' => 'Modify Blog Post',
+    'add_blog' => 'Add News Post',
+    'edit_blog' => 'Edit News Post',
+    'modify_blog' => 'Modify News Post',
     'no_blog_data' => 'No data found, add some posts!',
     'confirm_delete' => 'Are you sure?',
 
-    // ===================== BLOG CATEGORIES =====================
-    'manage_blog_categories' => 'Manage Blog Categories',
+    // ===================== NEWS CATEGORIES =====================
+    'manage_blog_categories' => 'Manage News Categories',
     'add_new_category' => 'Add New Category',
     'category_name' => 'Category Name',
     'add_category' => 'Add Category',
-    'blog_categories' => 'Blog Categories',
+    'blog_categories' => 'News Categories',
     'enter_category_name' => 'Enter category name',
     'no_categories_yet' => 'No categories yet. Add one using the form.',
     'category_delete_confirm' => 'This category will be permanently deleted.',

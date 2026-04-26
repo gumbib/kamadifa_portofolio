@@ -10,7 +10,6 @@ function preloader() {
 
 $(window).on('load', function () {
 	preloader();
-	wowAnimation();
 });
 
 
@@ -394,19 +393,7 @@ $('.portfolio__inner__nav button').on('click', function (event) {
 });
 
 
-/*=============================================
-	=    		 Wow Active  	         =
-=============================================*/
-function wowAnimation() {
-	var wow = new WOW({
-		boxClass: 'wow',
-		animateClass: 'animated',
-		offset: 0,
-		mobile: false,
-		live: true
-	});
-	wow.init();
-}
+
 
 
 })(jQuery);

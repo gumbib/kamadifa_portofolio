@@ -64,39 +64,50 @@
 @endsection
 
 @section('AjaxScript')
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
     <script type="text/javascript">
         $(document).ready(function(){
-            $('.delete-button').click( function(event){
+            $(document).on('click', '.delete-button', function(event){
                 event.preventDefault();
-                if(confirm('Are you sure ?'))
-                {
-                    let id = $(this).data('id');
-                    $.ajax({
-                        type: 'post',
-                        url: '{{route('contact-remove')}}',
-                        data:{
-                            '_token': '{{csrf_token()}}',
-                            'id' : id,
-                        },
-                        success : function(response)
-                        {
-                            Swal.fire({
-                                icon: 'success',
-                                title: response.msg,
-                                showDenyButton: false,
-                                showCancelButton: false,
-                            }).then((result) => {
-                                $('.row-id-'+id).remove();
-                            });
-                        },
-                        error: function(response) {
-                        }
-                    });
-                }
+                let id = $(this).data('id');
+                Swal.fire({
+                    title: 'Yakin ingin menghapus pesan ini?',
+                    text: 'Data yang dihapus tidak bisa dikembalikan!',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#6c757d',
+                    confirmButtonText: 'Ya, hapus!',
+                    cancelButtonText: 'Batal'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        $.ajax({
+                            type: 'post',
+                            url: '{{route('contact-remove')}}',
+                            data:{
+                                '_token': '{{csrf_token()}}',
+                                'id' : id,
+                            },
+                            success : function(response)
+                            {
+                                Swal.fire({
+                                    icon: 'success',
+                                    title: response.msg,
+                                    showDenyButton: false,
+                                    showCancelButton: false,
+                                }).then((result) => {
+                                    $('.row-id-'+id).remove();
+                                });
+                            },
+                            error: function(response) {
+                                Swal.fire({
+                                    icon: 'error',
+                                    title: 'Gagal menghapus',
+                                    text: 'Terjadi kesalahan, coba lagi.'
+                                });
+                            }
+                        });
+                    }
+                });
             });
         });
     </script>

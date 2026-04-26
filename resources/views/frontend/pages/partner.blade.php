@@ -5,22 +5,22 @@
             <div class="col-lg-6">
                 <ul class="partner__logo__wrap">
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_01.svg" alt="Tuna Netra - Disabilitas Penglihatan">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_01.svg" alt="Tuna Netra - Disabilitas Penglihatan">
                     </li>
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_02.svg" alt="Tuna Rungu - Disabilitas Pendengaran">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_02.svg" alt="Tuna Rungu - Disabilitas Pendengaran">
                     </li>
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_03.svg" alt="Tuna Daksa - Disabilitas Fisik">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_03.svg" alt="Tuna Daksa - Disabilitas Fisik">
                     </li>
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_04.svg" alt="Tuna Grahita - Disabilitas Intelektual">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_04.svg" alt="Tuna Grahita - Disabilitas Intelektual">
                     </li>
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_05.svg" alt="Tuna Laras - Disabilitas Emosional">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_05.svg" alt="Tuna Laras - Disabilitas Emosional">
                     </li>
                     <li>
-                        <img src="{{asset('frontend')}}/assets/img/icons/disability_06.svg" alt="Tuna Wicara - Disabilitas Bicara">
+                        <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/disability_06.svg" alt="Tuna Wicara - Disabilitas Bicara">
                     </li>
                 </ul>
             </div>

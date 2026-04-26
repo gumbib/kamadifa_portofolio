@@ -18,17 +18,17 @@
             <div class="col-xl-3">
                 <div class="services__item">
                     <div class="services__thumb">
-                        <a href="services-details.html"><img src="{{asset('frontend')
+                        <a href="services-details.html"><img loading="lazy" src="{{asset('frontend')
                             }}/assets/img/images/services_img01
                             .jpg"
                                                              alt=""></a>
                     </div>
                     <div class="services__content">
                         <div class="services__icon">
-                            <img class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon01
+                            <img loading="lazy" class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon01
                                 .png"
                                  alt="">
-                            <img class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon01.png"
+                            <img loading="lazy" class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon01.png"
                                  alt="">
                         </div>
                         <h3 class="title"><a href="services-details.html">Business Strategy</a></h3>
@@ -46,17 +46,17 @@
             <div class="col-xl-3">
                 <div class="services__item">
                     <div class="services__thumb">
-                        <a href="services-details.html"><img src="{{asset('frontend')
+                        <a href="services-details.html"><img loading="lazy" src="{{asset('frontend')
                             }}/assets/img/images/services_img02
                             .jpg"
                                                              alt=""></a>
                     </div>
                     <div class="services__content">
                         <div class="services__icon">
-                            <img class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon02
+                            <img loading="lazy" class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon02
                                 .png"
                                  alt="">
-                            <img class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon02.png"
+                            <img loading="lazy" class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon02.png"
                                  alt="">
                         </div>
                         <h3 class="title"><a href="services-details.html">Brand Strategy</a></h3>
@@ -74,17 +74,17 @@
             <div class="col-xl-3">
                 <div class="services__item">
                     <div class="services__thumb">
-                        <a href="services-details.html"><img src="{{asset('frontend')
+                        <a href="services-details.html"><img loading="lazy" src="{{asset('frontend')
                             }}/assets/img/images/services_img03
                             .jpg"
                                                              alt=""></a>
                     </div>
                     <div class="services__content">
                         <div class="services__icon">
-                            <img class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon03
+                            <img loading="lazy" class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon03
                                 .png"
                                  alt="">
-                            <img class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon03.png"
+                            <img loading="lazy" class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon03.png"
                                  alt="">
                         </div>
                         <h3 class="title"><a href="services-details.html">Product Design</a></h3>
@@ -102,17 +102,17 @@
             <div class="col-xl-3">
                 <div class="services__item">
                     <div class="services__thumb">
-                        <a href="services-details.html"><img src="{{asset('frontend')
+                        <a href="services-details.html"><img loading="lazy" src="{{asset('frontend')
                             }}/assets/img/images/services_img04
                             .jpg"
                                                              alt=""></a>
                     </div>
                     <div class="services__content">
                         <div class="services__icon">
-                            <img class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon04
+                            <img loading="lazy" class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon04
                                 .png"
                                  alt="">
-                            <img class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon04.png"
+                            <img loading="lazy" class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon04.png"
                                  alt="">
                         </div>
                         <h3 class="title"><a href="services-details.html">Visual Design</a></h3>
@@ -130,17 +130,17 @@
             <div class="col-xl-3">
                 <div class="services__item">
                     <div class="services__thumb">
-                        <a href="services-details.html"><img src="{{asset('frontend')
+                        <a href="services-details.html"><img loading="lazy" src="{{asset('frontend')
                             }}/assets/img/images/services_img03
                             .jpg"
                                                              alt=""></a>
                     </div>
                     <div class="services__content">
                         <div class="services__icon">
-                            <img class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon02
+                            <img loading="lazy" class="light" src="{{asset('frontend')}}/assets/img/icons/services_light_icon02
                                 .png"
                                  alt="">
-                            <img class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon02.png"
+                            <img loading="lazy" class="dark" src="{{asset('frontend')}}/assets/img/icons/services_icon02.png"
                                  alt="">
                         </div>
                         <h3 class="title"><a href="services-details.html">Web Development</a></h3>

@@ -8,7 +8,7 @@ $data = aboutModel::all()->first();
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6">
-                    <img style="height: 543px; width: 660px" src="{{url('uploads/images/about/' . $data->about_image)}}"
+                    <img loading="lazy" style="height: 543px; width: 660px" src="{{url('uploads/images/about/' . $data->about_image)}}"
                          alt="about
                     image">
             </div>
@@ -20,7 +20,7 @@ $data = aboutModel::all()->first();
                     </div>
                     <div class="about__exp">
                         <div class="about__exp__icon">
-                            <img src="{{asset('frontend')}}/assets/img/icons/about_icon.png" alt="">
+                            <img loading="lazy" src="{{asset('frontend')}}/assets/img/icons/about_icon.png" alt="">
                         </div>
                         <div class="about__exp__content">
                             <p> {{$data->sub_title}} </p>

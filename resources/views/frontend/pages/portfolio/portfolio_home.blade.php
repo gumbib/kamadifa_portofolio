@@ -42,7 +42,7 @@
                             @foreach($portfolios as $item)
                             <div class="portfolio__item">
                                 <div class="portfolio__thumb">
-                                    <img src="{{ url('uploads/images/portfolio/'.$item->image) }}" 
+                                    <img loading="lazy" src="{{ url('uploads/images/portfolio/'.$item->image) }}" 
                                         alt="{{ $item->title }}" 
                                         style="width: 100%; height: 480px; object-fit: cover; object-position: center;">
                                 </div>
@@ -75,7 +75,7 @@
                                 @foreach($catProjects as $item)
                                 <div class="portfolio__item">
                                     <div class="portfolio__thumb">
-                                        <img src="{{ url('uploads/images/portfolio/'.$item->image) }}" 
+                                        <img loading="lazy" src="{{ url('uploads/images/portfolio/'.$item->image) }}" 
                                             alt="{{ $item->title }}" 
                                             style="width: 100%; height: 480px; object-fit: cover; object-position: center;">
                                     </div>

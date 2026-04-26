@@ -103,9 +103,6 @@
 @endsection
 
 @section('AjaxScript')
-    <script src="https://code.jquery.com/jquery-3.6.1.min.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script type="text/javascript">
         $(document).ready(function(){
 
@@ -138,7 +135,7 @@
             });
 
             // ── INLINE EDIT ──
-            $('.edit-btn').click(function(){
+            $(document).on('click', '.edit-btn', function(){
                 var id = $(this).data('id');
                 $('#display-' + id).addClass('d-none');
                 $('#edit-input-' + id).removeClass('d-none');
@@ -147,7 +144,7 @@
                 $('#row-' + id + ' .cancel-btn').removeClass('d-none');
             });
 
-            $('.cancel-btn').click(function(){
+            $(document).on('click', '.cancel-btn', function(){
                 var id = $(this).data('id');
                 $('#edit-input-' + id).addClass('d-none').val($('#display-' + id).text());
                 $('#display-' + id).removeClass('d-none');
@@ -156,7 +153,7 @@
                 $('#row-' + id + ' .edit-btn').removeClass('d-none');
             });
 
-            $('.save-btn').click(function(){
+            $(document).on('click', '.save-btn', function(){
                 var id = $(this).data('id');
                 var newName = $('#edit-input-' + id).val();
 
@@ -177,7 +174,7 @@
             });
 
             // ── DELETE ──
-            $('.delete-btn').click(function(){
+            $(document).on('click', '.delete-btn', function(){
                 var id = $(this).data('id');
                 Swal.fire({
                     title: 'Are you sure?',

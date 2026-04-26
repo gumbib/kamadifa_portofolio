@@ -1497,20 +1497,15 @@ label {
       padding: 25px 0; } }
   .menu__area .mobile__nav__toggler {
     position: relative;
-    float: right;
     font-size: 30px;
     cursor: pointer;
     line-height: 1;
     color: #191B1E;
     display: none;
-    margin-top: 6px;
     border: 1px solid #191B1E;
     padding: 6px 10px;
     width: 50px;
     text-align: center; }
-    @media (max-width: 767.98px) {
-      .menu__area .mobile__nav__toggler {
-        margin-top: 1px; } }
   @media (max-width: 1199.98px) {
     .menu__area .mobile__nav__toggler {
       display: block; } }
@@ -5201,3 +5196,6 @@ body.active-dark-mode {
     border-color: #313B58; }
   .active-dark-mode .copyright__text p {
     color: #9099AB; }
+
+/* Bypass WOW.js hidden state since library is removed */
+.wow { visibility: visible !important; opacity: 1 !important; animation: none !important; transition: none !important; }

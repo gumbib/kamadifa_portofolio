@@ -6,8 +6,6 @@
 <script src="{{asset('frontend')}}/assets/js/jquery.magnific-popup.min.js"></script>
 <script src="{{asset('frontend')}}/assets/js/element-in-view.js"></script>
 <script src="{{asset('frontend')}}/assets/js/slick.min.js"></script>
-<script src="{{asset('frontend')}}/assets/js/ajax-form.js"></script>
-<script src="{{asset('frontend')}}/assets/js/wow.min.js"></script>
 <script src="{{asset('frontend')}}/assets/js/plugins.js"></script>
 <script src="{{asset('frontend')}}/assets/js/main.js"></script>
 <script src="{{asset('frontend')}}/assets/js/accessibility.js"></script>

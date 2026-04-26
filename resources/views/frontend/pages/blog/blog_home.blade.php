@@ -7,7 +7,7 @@
                 <div class="blog__post__item">
                     <div class="blog__post__thumb">
                         <a href="{{ route('blog.details', $item->id) }}">
-                            <img src="{{ url('uploads/images/blog/'.$item->image) }}" 
+                            <img loading="lazy" src="{{ url('uploads/images/blog/'.$item->image) }}" 
                                  alt="{{ $item->title }}"
                                  style="width: 100%; height: 250px; object-fit: cover;">
                         </a>

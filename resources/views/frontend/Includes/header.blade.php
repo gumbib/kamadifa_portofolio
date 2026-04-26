@@ -4,13 +4,11 @@
         <div class="container custom-container">
             <div class="row">
                 <div class="col-12">
-                    <div class="mobile__nav__toggler"><i class="fas fa-bars"></i></div>
                     <div class="menu__wrap">
                         <nav class="menu__nav">
                             <div class="logo">
                                 <a href="/" class="logo_black">
-                                    <img
-                                        src="{{ asset('frontend/assets/img/logo/logo_black.png') }}"
+                                    <img loading="lazy"                                         src="{{ asset('frontend/assets/img/logo/logo_black.png') }}"
                                         alt=""
                                         style="max-width: 80px; height: auto;"
                                     >
@@ -49,8 +47,11 @@
                                     </li>
                                 </ul>
                             </div>
-                            <div class="header__btn d-none d-md-block">
-                                <a href="/contact" class="btn">{{ __('messages.contact') }}</a>
+                            <div class="header__action d-flex align-items-center">
+                                <div class="header__btn d-none d-md-block" style="margin-right: 20px;">
+                                    <a href="/contact" class="btn">{{ __('messages.contact') }}</a>
+                                </div>
+                                <div class="mobile__nav__toggler"><i class="fas fa-bars"></i></div>
                             </div>
                         </nav>
                     </div>
@@ -59,9 +60,9 @@
                         <nav class="menu__box">
                             <div class="close__btn"><i class="fal fa-times"></i></div>
                             <div class="nav-logo">
-                                <a href="index.html" class="logo_black"><img src="{{asset('frontend')
+                                <a href="index.html" class="logo_black"><img loading="lazy" src="{{asset('frontend')
                                 }}/assets/img/logo/logo_black.png" alt=""></a>
-                                <!-- <a href="index.html" class="logo_white"><img src="{{asset('frontend')
+                                <!-- <a href="index.html" class="logo_white"><img loading="lazy" src="{{asset('frontend')
                                 }}/assets/img/logo/logo_white.png" alt=""></a> -->
                             </div>
                             <div class="menu__outer">
